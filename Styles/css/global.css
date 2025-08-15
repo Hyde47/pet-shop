@@ -1,0 +1,235 @@
+* {
+  font-family: "Gowun Dodum", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+div {
+  box-sizing: border-box;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  padding: 0;
+}
+
+.tm-w-100 {
+  width: 100%;
+}
+
+.h-100 {
+  height: 100%;
+}
+
+.tm-flex {
+  display: flex;
+}
+
+.tm-flex-column {
+  flex-direction: column;
+}
+
+.tm-ml-auto {
+  margin-left: auto !important;
+}
+
+.tm-mt-auto {
+  margin-top: auto !important;
+}
+
+.tm-mr-5 {
+  margin-right: 5px;
+}
+
+.tm-mr-10 {
+  margin-right: 10px;
+}
+
+.tm-mr-15 {
+  margin-right: 15px;
+}
+
+.tm-padding-5 {
+  padding: 5px;
+}
+
+.tm-relative {
+  position: relative;
+}
+
+.tm-align-items-center {
+  align-items: center;
+}
+
+.tm-font-size-12 {
+  font-size: 12px;
+}
+
+.tm-line {
+  line-height: 1.5;
+  width: 100%;
+  height: 1px;
+  background: #FFFFFF;
+}
+
+.tm-line-span {
+  width: fit-content;
+  margin: 0px 10px;
+  white-space: nowrap;
+  color: #FFFFFF;
+  font-size: 16px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #a61f1f #f1f1f1;
+}
+
+input,
+textarea,
+select,
+button {
+  all: unset;
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  background-color: #e9e9e9;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  transition: all 400ms ease-in-out;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #1D1D1D;
+  border: 1px solid #1D1D1D;
+  color: #FFFFFF;
+}
+
+.ps-main-body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #D9D9D9;
+  height: 100vh;
+}
+
+.ps-master-page {
+  display: flex;
+  height: 100%;
+  font-size: 16px;
+}
+.ps-master-page .ps-menu {
+  width: 230px;
+  color: #FFFFFF;
+  background-color: #1D1D1D;
+  height: 100%;
+}
+.ps-master-page .ps-menu img {
+  padding: 10px;
+  height: 30px;
+}
+.ps-master-page .ps-menu .ps-menu-items-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  height: calc(100% - 72px);
+}
+.ps-master-page .ps-menu .ps-menu-items-container .ps-menu-item {
+  display: flex;
+  gap: 20px;
+  padding: 11px 20px;
+  transition: all 300ms ease-in-out;
+}
+.ps-master-page .ps-menu .ps-menu-items-container .ps-menu-item.ps-logout {
+  margin-top: auto;
+}
+.ps-master-page .ps-menu .ps-menu-items-container .ps-menu-item i {
+  font-size: 20px;
+}
+.ps-master-page .ps-menu .ps-menu-items-container .ps-menu-item.ps-active {
+  background-color: #535151;
+  border-left: 4px solid #a61f1f;
+}
+.ps-master-page .ps-menu .ps-menu-items-container .ps-menu-item:hover {
+  border-left: 4px solid #a61f1f !important;
+  background-color: #535151;
+}
+.ps-master-page .ps-menu .ps-menu-items-container .ps-menu-item.menu-item-active {
+  border-left: 4px solid #a61f1f !important;
+  background-color: #535151 !important;
+}
+.ps-master-page input {
+  padding: 3px 6px;
+  border-radius: 4px;
+  background-color: #E9E9E9;
+  border: #ddd 1px solid !important;
+}
+.ps-master-page input:focus, .ps-master-page input:focus-visible {
+  border: #ddd 1px solid !important;
+}
+.ps-master-page .ps-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.ps-master-page .ps-header {
+  background-color: #FFFFFF;
+  width: 100%;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #D9D9D9;
+}
+.ps-master-page .ps-header .fa-cart-shopping {
+  font-size: 20px;
+  color: #a61f1f;
+}
+.ps-master-page .ps-header .tm-ps-header-user {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+.ps-master-page .ps-header .tm-ps-header-user .tm-ps-user-name {
+  color: #a61f1f;
+  font-weight: 600;
+}
+.ps-master-page .ps-header .tm-ps-header-user .tm-user-img {
+  height: 42px;
+  width: 42px;
+  border-radius: 100%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+.ps-master-page .ps-header .tm-ps-header-user .tm-user-details {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  margin-right: 10px;
+}
+.ps-master-page .ps-header .tm-ps-header-user .fa-circle-user {
+  font-size: 25px;
+  color: #1D1D1D;
+}
+.ps-master-page .ps-hp-height {
+  height: calc(100% - 60px) !important;
+}/*# sourceMappingURL=global.css.map */

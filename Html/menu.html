@@ -1,0 +1,14 @@
+<nav class="ps-menu" >
+    <img src="../img/logo-icon-white.svg" alt="PetShop Logo">
+    <ul class="ps-menu-items-container">
+        <li ng-class="{'menu-item-active' : item.id == activeMenuId} " ng-click="MenuActive(item)" class="ps-menu-item" ng-repeat="item in dummyMenuItems">
+            <i class="{{item.icon}}"></i>
+            <a href="#">{{item.name}}</a>
+        </li>
+
+        <li class="ps-menu-item ps-logout">
+            <i class="fa-solid fa-gear"></i>
+            <a href="#">Logout</a>
+        </li>
+    </ul>
+</nav>

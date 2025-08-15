@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PetShop</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo-icon-white.svg">
+
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../Styles/css/global.css"/>
+    <link rel="stylesheet" href="../Styles/css/home-page.css"/>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+    <script src="../Script/MainJs.js"></script>
+
+    <!-- Style -->
+    <script src="https://kit.fontawesome.com/cc7e0e400b.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="ps-main-body" ng-app="mainCtrl" ng-controller="mainCtrl">
+   
+    <div class="h-100 tm-w-100">
+        <div class="ps-master-page">
+            <div ng-include=" '../Html/menu.html' "></div>
+            <div class="ps-main">
+                <div ng-include=" '../Html/navigation.html' "></div>
+                <div class="ps-hp-height" ng-include=" '../Html/homePage.html' "></div>
+            </div>
+            
+        </div>
+    </div>
+</body>
+
+</html>
