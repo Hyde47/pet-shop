@@ -1,0 +1,52 @@
+<div class="hp-wrapper">
+    <section class="pet-section">
+        <div class="pet-section-search">
+            <input type="text" class="tm-input" placeholder="Search for pets..." ng-model="searchPetText">
+            <button class="tm-ml-auto tm-mr-10" ng-click="searchPet()"><i class="fa-light fa-plus tm-mr-5"></i>Add</button>
+            <button class="tm-mr-10" ng-click="openFilter()" > <i class="fa-light fa-square-sliders-vertical tm-mr-5"></i>Filter</button>
+
+            <button ng-click="toggleCart()"><i class="fa-light fa-cart-shopping tm-mr-5"></i>Cart</button>
+        </div>
+
+        <div class="grid-menu-wrapper">
+            <div class="pet-item-grid">
+            <article ng-class="{'item-selected': item.isSelected}" ng-click="addToCart(item)"  class="pet-item" ng-repeat="item in dummyPetList">
+                <header><i class="fa-solid fa-rabbit"></i></header>
+
+                <div class="tm-flex tm-gap-10 tm-w-100 tm-padding-5 tm-relative">
+                    <img ng-src="assets/images/{{item.img}}" alt="Pet image" class="pet-item-img">
+                    <div class="pet-item-content">
+                        <div class="tm-w-100">
+                            <div class="tm-flex tm-flex-column tm-gap-10 tm-w-100">
+                                <div>Name</div>
+                                <div class="content-field">{{item.name}}</div>
+                            </div>
+
+                            <div class="tm-flex tm-gap-10">
+                                <div class="tm-content-width-custom">
+                                    <div class="tm-flex tm-flex-column tm-gap-10 tm-w-100">
+                                    <div>Breed</div>
+                                    <div class="content-field">{{item.breed}}</div>
+                                    </div>
+                                    <div>
+                                        <div>Sex</div>
+                                        <div class="content-field">{{item.sex}}</div>
+                                    </div>
+                                </div>
+                                <div class="tm-content-age-block">
+                                    <div>Age:</div>
+                                    <div class="content-field tm-age-content">{{item.age}}</div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <div ng-include=" '../public/templates/partials/cart.html' "> </div>
+        
+    </section>
+
+</div>
