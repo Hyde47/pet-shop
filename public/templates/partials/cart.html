@@ -1,0 +1,28 @@
+<div class="cart-section" ng-class="{'cart-active': isCartActive}">
+          
+    <div class="tm-flex tm-align-items-center">
+        <div class="tm-line"></div>
+        <span class="tm-line-span">Cart Preview</span>
+        <div class="tm-line"></div>
+    </div>
+    <div ng-repeat="item in cart">
+        <div class="cart-item">
+            <img ng-src="assets/images/{{item.img}}" alt="Cart item image" class="cart-item-img" >
+            <i ng-click="addToCart(item)" class="fa-solid fa-delete-left"></i>
+            <div class="cart-item-details">
+                <div class="cart-item-name">{{item.name}}</div>
+                <div class="cart-item-breed">{{item.breed}}</div>
+            </div>
+            <div class="cart-item-price">${{item.price}}</div>
+        </div>
+    </div>
+    <div class="tm-line tm-mt-auto"></div>
+    <div class="tm-flex tm-align-items-center tm-padding-10">
+        <div class="tm-line-span">Total:</div>
+        <div class="tm-line-span tm-ml-auto">${{cartTotal}}</div>
+        
+    </div>
+
+    <button class="tm-mr-10 tm-mt-10 checkout-btn" ng-click="checkout()">Proceed To Checkout <i class="fa-light fa-arrow-right-from-arc"></i></button>
+    
+</div>
