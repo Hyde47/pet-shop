@@ -13,7 +13,7 @@
                 <header><i class="fa-solid fa-rabbit"></i></header>
 
                 <div class="tm-flex tm-gap-10 tm-w-100 tm-padding-5 tm-relative">
-                    <img ng-src="../img/{{item.img}}" alt="Pet image" class="pet-item-img">
+                    <img ng-src="../Html/img/{{item.img}}" alt="Pet image" class="pet-item-img">
                     <div class="pet-item-content">
                         <div class="tm-w-100">
                             <div class="tm-flex tm-flex-column tm-gap-10 tm-w-100">
@@ -53,7 +53,7 @@
             </div>
             <div ng-repeat="item in cart">
                 <div class="cart-item">
-                    <img ng-src="../img/{{item.img}}" alt="Cart item image" class="cart-item-img">
+                    <img ng-src="../Html/img/{{item.img}}" alt="Cart item image" class="cart-item-img">
                     <i ng-click="addToCart(item)" class="fa-solid fa-delete-left"></i>
                     <div class="cart-item-details">
                         <div class="cart-item-name">{{item.name}}</div>

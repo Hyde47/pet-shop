@@ -1,6 +1,11 @@
-var app = angular.module('mainCtrl', []);
-app.controller('mainCtrl', function($scope) {
+var app = angular.module('mainCtrl', ["ngRoute"]);
+app.controller('mainCtrl', function($scope, $uibModal){
 
+
+
+
+
+  // ================== Variables ======================= //
   $scope.firstName = "John";
   $scope.lastName = "Doe";
   $scope.activeMenuId = 0;
@@ -15,11 +20,11 @@ app.controller('mainCtrl', function($scope) {
   }
 
   $scope.dummyMenuItems = [
-    {id: 0, name: "Pets", icon: "fa-light fa-paw", link: "#/home" },
-    {id: 1, name: "Products", icon: "fa-light fa-box", link: "#/products" },
-    {id: 2, name: "Cart", icon: "fa-light fa-cart-shopping", link: "#/cart" },
-    {id: 3, name: "History", icon: "fa-light fa-receipt", link: "#/orders" },
-    {id: 4, name: "Profile", icon: "fa-light fa-user", link: "#/profile" }
+    {id: 0, name: "Pets", icon: "fa-light fa-paw", link: "#/Pets" },
+    {id: 1, name: "Products", icon: "fa-light fa-box", link: "#/Products" },
+    {id: 2, name: "Cart", icon: "fa-light fa-cart-shopping", link: "#/Cart" },
+    {id: 3, name: "History", icon: "fa-light fa-receipt", link: "#/Orders" },
+    {id: 4, name: "Profile", icon: "fa-light fa-user", link: "#/Profile" }
   ];
 
   $scope.dummyPetList = [
@@ -86,6 +91,45 @@ app.controller('mainCtrl', function($scope) {
     $scope.isCartActive = !$scope.isCartActive;
   }
 
+  $scope.openFilter = () =>{
+    var modalInstance = $uibModal.open({
+      templateUrl: 'myModalContent.html',
+      controller: 'ModalInstanceCtrl',
+    })
+    
+  }
 
 
+
+});
+
+
+app.config(($locationProvider, $routeProvider) =>{
+
+  $locationProvider.hashPrefix('');
+  
+  $routeProvider
+    .when("/Pets", {
+      templateUrl: "Pets.html",
+      controller: "mainCtrl"
+    })
+    .when("/Products", {
+      templateUrl: "Products.html",
+      controller: "DogsCtrl"
+    })
+    .when("/Cart", {
+      templateUrl: "Cart.html",
+      controller: "CatsCtrl"
+    })
+    .when("/History", {
+      templateUrl: "History.html",
+      controller: "CatsCtrl"
+    })
+    .when("/Profile", {
+      templateUrl: "Profile.html",
+      controller: "CatsCtrl"
+    })
+    .otherwise({
+      redirectTo: "/Pets"
+    });
 });
